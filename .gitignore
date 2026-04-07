@@ -3,6 +3,7 @@
 # ========================
 .env
 *.env.*
+!.env.example
 
 # ========================
 # Vosk model (large binary)
