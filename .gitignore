@@ -1,0 +1,49 @@
+# ========================
+# Secret / Sensitive
+# ========================
+.env
+*.env.*
+
+# ========================
+# Vosk model (large binary)
+# ========================
+model/
+model-*/
+vosk-model*/
+
+# ========================
+# Python
+# ========================
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+
+# ========================
+# Virtual environment
+# ========================
+venv/
+env/
+.venv/
+.env/
+
+# ========================
+# Audio assets (keep voices/ structure but not the actual files)
+# ========================
+voices/**/*.mp3
+voices/**/*.wav
+voices/**/*.ogg
+voices/**/*.flac
+
+# ========================
+# IDE / OS
+# ========================
+.vscode/
+.idea/
+*.DS_Store
+Thumbs.db
+
+# ========================
+# Logs
+# ========================
+*.log
